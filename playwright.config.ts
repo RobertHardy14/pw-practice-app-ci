@@ -38,7 +38,8 @@ export default defineConfig({
 
   webServer: {
     command: 'npm start',
-    url: 'http://localhost:4200'
+    url: 'http://localhost:4200',
+    timeout: 180000
   }
 
 });
