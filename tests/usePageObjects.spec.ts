@@ -35,6 +35,6 @@ test.only('testing with argos CI', async ({ page }) => {
     const pm = new PageManager(page)
     await pm.navigateTo().formLayoutsPage()
     await pm.navigateTo().datePickerPage()
-    await expect(page).toHaveURL(/\/pages\/forms\/datepicker-intentional-failure$/)
+    await expect(page).toHaveURL(/\/pages\/forms\/datepicker$/)
 
 })
